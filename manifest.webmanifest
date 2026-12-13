@@ -1,0 +1,24 @@
+{
+  "id": "/trek-recorder/",
+  "name": "트레킹 기록기",
+  "short_name": "트레킹기록",
+  "description": "GPS 경로·사진·메모를 기록하고, 코스 이탈·일몰 알림과 긴급 위치(국가지점번호)를 알려 주며, 끝나면 블로그 글까지 만들어 주는 트레킹 앱",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbfbf2",
+  "theme_color": "#13242e",
+  "lang": "ko",
+  "dir": "ltr",
+  "categories": ["sports", "travel", "lifestyle"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "기록 목록", "short_name": "목록", "url": "./?view=list&source=shortcut", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}
+  ]
+}
